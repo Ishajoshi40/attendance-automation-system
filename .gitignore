@@ -1,0 +1,51 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# =========================
+# Firebase (CRITICAL)
+# =========================
+serviceAccountKey.json
+
+# =========================
+# Generated data & outputs
+# =========================
+attendance_logs/
+results/
+data/encodings.pkl
+
+# Optional: ignore prepared face images if large
+data/dataset/prepared/
+
+# =========================
+# Jupyter / Experiments
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.swp
